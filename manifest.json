@@ -2,6 +2,12 @@
   "title": "1000 Names of Macskusz",
   "items": [
     {
+      "title": "Fliederfron",
+      "date": "December 2, 2026",
+      "image": "assets/macskusz_2026-12-02_1_534e01ebd943.png",
+      "video": ""
+    },
+    {
       "title": "Peterchor",
       "date": "December 1, 2026",
       "image": "assets/macskusz_2026-12-01_3_d392a483fcb4.png",
@@ -35,12 +41,6 @@
       "title": "Goldwache",
       "date": "November 26, 2026",
       "image": "assets/macskusz_2026-11-26_1_be153c805909.png",
-      "video": ""
-    },
-    {
-      "title": "Antlitzlauscher",
-      "date": "November 25, 2026",
-      "image": "assets/macskusz_2026-11-25_1_af9a9134407c.png",
       "video": ""
     },
     {
