@@ -2,6 +2,12 @@
   "title": "1000 Names of Macskusz",
   "items": [
     {
+      "title": "Samtspindel",
+      "date": "January 2, 2027",
+      "image": "assets/macskusz_2027-01-02_1_b10f0e58f3db.png",
+      "video": ""
+    },
+    {
       "title": "Uferöffner",
       "date": "January 1, 2027",
       "image": "assets/macskusz_2027-01-01_2_1ed81511cc9f.png",
@@ -35,12 +41,6 @@
       "title": "Stillwasser Lauscher",
       "date": "December 28, 2026",
       "image": "assets/macskusz_2026-12-28_1_8c47bc53c7c8.png",
-      "video": ""
-    },
-    {
-      "title": "Siegelmähre",
-      "date": "December 27, 2026",
-      "image": "assets/macskusz_2026-12-27-extra-siegelmaehre-11223_3_3a649d0d46ee.png",
       "video": ""
     },
     {
